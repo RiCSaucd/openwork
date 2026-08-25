@@ -1,0 +1,212 @@
+{
+  "city": "St. Augustine",
+  "state": "FL",
+  "defaultZip": "32084",
+  "zips": ["32080", "32084", "32086", "32092", "32095"],
+  "retailers": {
+    "publix": {
+      "name": "Publix",
+      "focus": "bogo",
+      "adCycle": "Wednesday through Tuesday",
+      "weeklyAd": "https://www.publix.com/savings/weekly-ad",
+      "accessibleAd": "https://accessibleweeklyad.publix.com/",
+      "locator": "https://www.publix.com/locations",
+      "flippQuery": "Publix",
+      "locations": [
+        {
+          "id": "publix-south",
+          "name": "Publix at St. Augustine South",
+          "address": "2100 US Highway 1 South, St. Augustine, FL 32086",
+          "zip": "32086",
+          "neighborhood": "south"
+        },
+        {
+          "id": "publix-southpark",
+          "name": "Publix at Southpark",
+          "address": "200 Southpark Boulevard, St. Augustine, FL 32086",
+          "zip": "32086",
+          "neighborhood": "south"
+        },
+        {
+          "id": "publix-beach",
+          "name": "Publix at Sea Colony",
+          "address": "4255 A1A South, St. Augustine, FL 32080",
+          "zip": "32080",
+          "neighborhood": "island"
+        },
+        {
+          "id": "publix-wgv",
+          "name": "Publix at World Golf Village",
+          "address": "70 Tuscan Way, St. Augustine, FL 32092",
+          "zip": "32092",
+          "neighborhood": "west"
+        },
+        {
+          "id": "publix-palencia",
+          "name": "Publix at Palencia",
+          "address": "400 Palencia Village Drive, St. Augustine, FL 32095",
+          "zip": "32095",
+          "neighborhood": "north"
+        }
+      ]
+    },
+    "walmart": {
+      "name": "Walmart",
+      "focus": "organic",
+      "adCycle": "Varies; check current rollbacks and the store flyer",
+      "weeklyAd": "https://www.walmart.com/shop/deals",
+      "flyer": "https://www.walmart.com/store/flyer",
+      "locator": "https://www.walmart.com/store-finder",
+      "organicBrands": ["Great Value Organic", "Marketside Organic", "USDA Organic"],
+      "flippQuery": "Walmart",
+      "locations": [
+        {
+          "id": "walmart-sr16",
+          "name": "Walmart Supercenter on State Road 16",
+          "address": "190 State Road 16, St. Augustine, FL 32084",
+          "zip": "32084",
+          "neighborhood": "west"
+        },
+        {
+          "id": "walmart-us1",
+          "name": "Walmart Supercenter on US 1",
+          "address": "2101 US Highway 1 South, St. Augustine, FL 32086",
+          "zip": "32086",
+          "neighborhood": "south"
+        }
+      ]
+    },
+    "aldi": {
+      "name": "Aldi",
+      "focus": "weekly-specials",
+      "adCycle": "Wednesday through Tuesday",
+      "weeklyAd": "https://www.aldi.us/weekly-specials",
+      "locator": "https://www.aldi.us/en/weekly-specials/store-locator/",
+      "organicBrands": ["Simply Nature"],
+      "flippQuery": "ALDI",
+      "locations": [
+        {
+          "id": "aldi-sr312",
+          "name": "Aldi on State Road 312",
+          "address": "180 State Road 312, St. Augustine, FL 32086",
+          "zip": "32086",
+          "neighborhood": "south"
+        },
+        {
+          "id": "aldi-ponce",
+          "name": "Aldi on Ponce de Leon",
+          "address": "1905 N Ponce de Leon Boulevard, St. Augustine, FL 32084",
+          "zip": "32084",
+          "neighborhood": "west"
+        },
+        {
+          "id": "aldi-wgv",
+          "name": "Aldi at World Golf Village",
+          "address": "51 Tuscan Way, St. Augustine, FL 32092",
+          "zip": "32092",
+          "neighborhood": "west"
+        }
+      ]
+    },
+    "dollar-general": {
+      "name": "Dollar General",
+      "focus": "digital-coupons",
+      "adCycle": "Weekly ad plus app coupons",
+      "weeklyAd": "https://www.dollargeneral.com/weekly-ad",
+      "locator": "https://www.dollargeneral.com/store-locator",
+      "flippQuery": "Dollar General",
+      "locations": [
+        {
+          "id": "dg-sr16",
+          "name": "Dollar General on State Road 16",
+          "address": "250 State Road 16, St. Augustine, FL 32084",
+          "zip": "32084",
+          "neighborhood": "west"
+        },
+        {
+          "id": "dg-us1",
+          "name": "Dollar General on US 1 South",
+          "address": "1795 US Highway 1 South, St. Augustine, FL 32086",
+          "zip": "32086",
+          "neighborhood": "south"
+        },
+        {
+          "id": "dg-beach",
+          "name": "Dollar General on A1A",
+          "address": "500 A1A Beach Boulevard, St. Augustine Beach, FL 32080",
+          "zip": "32080",
+          "neighborhood": "island"
+        },
+        {
+          "id": "dg-palencia",
+          "name": "Dollar General near Palencia",
+          "address": "155 Palencia Village Drive, St. Augustine, FL 32095",
+          "zip": "32095",
+          "neighborhood": "north"
+        }
+      ]
+    },
+    "cvs": {
+      "name": "CVS",
+      "focus": "extrabucks",
+      "adCycle": "Sunday through Saturday",
+      "weeklyAd": "https://www.cvs.com/weeklyad",
+      "locator": "https://www.cvs.com/store-locator",
+      "flippQuery": "CVS",
+      "locations": [
+        {
+          "id": "cvs-us1",
+          "name": "CVS on US 1 South",
+          "address": "2201 US Highway 1 South, St. Augustine, FL 32086",
+          "zip": "32086",
+          "neighborhood": "south"
+        },
+        {
+          "id": "cvs-sr16",
+          "name": "CVS on State Road 16",
+          "address": "130 State Road 16, St. Augustine, FL 32084",
+          "zip": "32084",
+          "neighborhood": "west"
+        },
+        {
+          "id": "cvs-beach",
+          "name": "CVS on A1A",
+          "address": "315 A1A Beach Boulevard, St. Augustine Beach, FL 32080",
+          "zip": "32080",
+          "neighborhood": "island"
+        }
+      ]
+    },
+    "walgreens": {
+      "name": "Walgreens",
+      "focus": "walgreens-cash",
+      "adCycle": "Sunday through Saturday",
+      "weeklyAd": "https://www.walgreens.com/weeklyad",
+      "locator": "https://www.walgreens.com/storelocator",
+      "flippQuery": "Walgreens",
+      "locations": [
+        {
+          "id": "walgreens-us1",
+          "name": "Walgreens on US 1 South",
+          "address": "1800 US Highway 1 South, St. Augustine, FL 32086",
+          "zip": "32086",
+          "neighborhood": "south"
+        },
+        {
+          "id": "walgreens-sr16",
+          "name": "Walgreens on State Road 16",
+          "address": "270 State Road 16, St. Augustine, FL 32084",
+          "zip": "32084",
+          "neighborhood": "west"
+        },
+        {
+          "id": "walgreens-beach",
+          "name": "Walgreens on A1A",
+          "address": "200 A1A Beach Boulevard, St. Augustine Beach, FL 32080",
+          "zip": "32080",
+          "neighborhood": "island"
+        }
+      ]
+    }
+  }
+}
